@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: pemiscot-ip-audit-system
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: npm start
+    envVars:
+      - key: APP_PASSCODE
+        sync: false
